@@ -134,4 +134,6 @@ The project uses the Page Object Model (POM) approach:
 
 ## Author
 
+Name: Kruthika G
+SAP ID: 56034810
 Developed as part of the Skill Up – SDET Track – Bronze Badge.
