@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+.pytest_cache/
+
+.env
+TestData.xlsx
+
+*.pyc
+.idea/
+.vscode/
+
+reports/*
+!reports/.gitkeep
